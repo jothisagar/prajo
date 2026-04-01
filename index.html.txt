@@ -1,0 +1,7 @@
+<script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+<df-messenger
+  intent="WELCOME"
+  chat-title="PRAJO"
+  agent-id="695f02cb-ca58-4d9a-8e43-6b9ae4455a6d"
+  language-code="en"
+></df-messenger>
